@@ -3,3 +3,4 @@ streamlit
 requests
 pillow
 numpy
+av<17
